@@ -25,4 +25,4 @@ Classifies incoming messages, extracts structured data, and drafts replies in Pe
 ---
 
 ### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/keyvan-akhyani) · akhyani.keyvan1@gmail.com or akeayvan.sut@gamil.com
+[LinkedIn](https://www.linkedin.com/in/keyvan-akhyani) · akeayvan.sut@gamil.com
